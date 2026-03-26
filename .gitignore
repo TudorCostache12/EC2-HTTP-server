@@ -1,0 +1,10 @@
+app/landing-page/node_modules
+app/landing-page/build
+terraform/.terraform
+terraform/terraform.tfstate
+app/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/variables.tf
+terraform/*.tfvars
+ansible/inventory.ini
+secrets.csv
